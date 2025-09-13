@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smis>
+    <!--Measurements created with SeamlyMe v2025.9.1.212 (https://seamly.io/).-->
+    <version>0.3.4</version>
+    <read-only>false</read-only>
+    <notes/>
+    <unit>inch</unit>
+    <pm_system>998</pm_system>
+    <personal>
+        <family-name/>
+        <given-name/>
+        <birth-date>1800-01-01</birth-date>
+        <gender>unknown</gender>
+        <email/>
+    </personal>
+    <body-measurements>
+        <m name="height" value="69"/>
+        <m name="waist_circ" value="37"/>
+        <m name="shoulder_length" value="6"/>
+        <m name="shoulder_tip_to_shoulder_tip_f" value="15"/>
+        <m name="across_chest_f" value="19"/>
+        <m name="hip_circ" value="40"/>
+        <m name="neck_front_to_waist_flat_f" value="18"/>
+        <m name="body_torso_circ" value="70"/>
+        <m name="armpit_to_waist_side" value="15"/>
+    </body-measurements>
+</smis>

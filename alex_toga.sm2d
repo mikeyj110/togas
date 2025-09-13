@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pattern>
+    <!--Pattern created with Seamly2D v2025.9.1.212 (https://seamly.io).-->
+    <version>0.7.2</version>
+    <unit>inch</unit>
+    <description/>
+    <notes/>
+    <measurements>../measurements/individual/alex.smis</measurements>
+    <variables/>
+    <draftBlock name="Alex_Toga">
+        <calculation>
+            <point id="1" mx="0.0520833" my="0.104167" name="A" showPointName="true" type="single" x="0.3125" y="0.416667"/>
+            <point angle="180" basePoint="1" id="2" length="shoulder_tip_to_shoulder_tip_f/2" lineColor="darkviolet" lineType="dashLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A1" showPointName="true" type="endLine"/>
+            <point angle="270" basePoint="1" id="3" length="neck_front_to_waist_flat_f" lineColor="darkviolet" lineType="dashLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A2" showPointName="true" type="endLine"/>
+            <point angle="180" basePoint="3" id="4" length="waist_circ/4" lineColor="darkviolet" lineType="dashLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A3" showPointName="true" type="endLine"/>
+            <point angle="90" basePoint="4" id="5" length="armpit_to_waist_side" lineColor="darkviolet" lineType="dashLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A4" showPointName="true" type="endLine"/>
+            <point angle="0" basePoint="2" id="6" length="shoulder_length" lineColor="deepskyblue" lineType="solidLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A5" showPointName="true" type="endLine"/>
+            <point angle="0" basePoint="2" id="7" length="2.5" lineColor="black" lineType="solidLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A6" showPointName="true" type="endLine"/>
+            <point angle="270" basePoint="2" id="8" length="12" lineColor="darkviolet" lineType="dashLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A7" showPointName="true" type="endLine"/>
+            <point angle="270" basePoint="1" id="9" length="7" lineColor="deeppink" lineType="solidLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A8" showPointName="true" type="endLine"/>
+            <spline color="black" id="10" lineWeight="1" penStyle="solidLine" point1="2" point2="9" point3="8" point4="8" type="cubicBezier"/>
+            <spline angle1="308.721" angle2="160.138" color="black" id="11" length1="4.82595" length2="4.31772" lineWeight="1" penStyle="solidLine" point1="7" point4="9" type="simpleInteractive"/>
+            <point angle="253.253" basePoint="8" id="12" length="6.24667" lineColor="black" lineType="solidLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A9" showPointName="true" type="endLine"/>
+            <point angle="359.711" basePoint="12" id="13" length="9.31696" lineColor="black" lineType="solidLine" lineWeight="1" mx="0.0520833" my="0.104167" name="A10" showPointName="true" type="endLine"/>
+        </calculation>
+        <modeling/>
+        <pieces/>
+        <groups/>
+        <images/>
+    </draftBlock>
+</pattern>
